@@ -1,2 +1,2 @@
 # Brief-Ready
-for hackathon
+for HackTheFuture Hackathon
